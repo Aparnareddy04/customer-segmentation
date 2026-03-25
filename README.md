@@ -1,4 +1,4 @@
-# Customer Segmentation Analysis
+4# Customer Segmentation Analysis
 
 ## 📌 Project Overview
 This project focuses on analyzing customer data to identify different customer segments based on their behavior.
@@ -18,7 +18,7 @@ This project focuses on analyzing customer data to identify different customer s
 - Helped understand customer behavior patterns
 
 ## 📷 Output
-(See the image above for visualization)
+![Customer Segmentation Output](customer_plot.jpeg)
 
 ## 🚀 Conclusion
 This project helped me understand how to analyze and segment customers using data analysis techniques.
